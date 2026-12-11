@@ -1,0 +1,28 @@
+Run date: Tue Dec  8 16:33:15 UTC 2026
+OS (run environment): Linux 6.8.0-149-generic aarch64
+Python 3.10.12
+Repo commit: 907c0b579c2e2d83f0eae1b2ac9e720cde4e5623 (Fri Apr 17 15:41:25 2026 +0900)
+CUDA available: False
+ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
+
+--- pip freeze ---
+click==8.2.1
+filelock==4.1.0
+fsspec==2026.9.0
+jinja2==3.1.6
+markupsafe==3.0.4
+mpmath==1.3.0
+networkx==3.4.2
+numpy==2.2.6
+opencv-contrib-python==4.13.0.92
+pillow==12.3.0
+platformdirs==4.12.4
+python-speech-features==0.6
+scenedetect==0.6.7.1
+scipy==1.15.3
+sympy==1.13.1
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+tqdm==4.70.1
+typing-extensions==4.16.0
